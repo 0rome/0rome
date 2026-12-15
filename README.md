@@ -195,7 +195,10 @@ A first-person horror game built with **Unity HDRP**, focused on atmosphere, ten
 </div>
 
 ---
-
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="SMILEY Horror Background">
+</div>
+---
 ## 📈 Contribution Activity
 
 <div align="center">
