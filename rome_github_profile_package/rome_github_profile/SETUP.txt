@@ -1,0 +1,15 @@
+ROME — GITHUB PROFILE README
+
+1. Create a PUBLIC repository named exactly: 0rome
+2. Make sure the repository owner is your GitHub account: 0rome
+3. Upload README.md and the assets/ and .github/ folders from this package.
+4. Commit to the main branch.
+5. In the repository, open Settings → Actions → General and ensure workflows are allowed.
+6. Open Actions → Generate contribution snake → Run workflow once.
+7. The snake will publish to the output branch. The README image should appear after the workflow completes.
+
+The README uses external services for typing text, stats, streak and activity graph.
+Those services may occasionally be unavailable or rate-limited. GitHub statistics are fetched dynamically;
+they are not hard-coded.
+
+You can replace assets/profile-banner.png with your own artwork at any time.
