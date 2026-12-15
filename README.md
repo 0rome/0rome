@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Rome — Unity Game Developer" width="100%" />
+<img src="assets/profile-banner_2.png" alt="Rome — Unity Game Developer" width="100%" />
 
 <a href="https://github.com/0rome">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=E53945&center=true&vCenter=true&width=650&lines=Unity+Game+Developer;C%23+Developer;Building+atmospheric+worlds;Crafting+immersive+horror+experiences" alt="Typing SVG" />
