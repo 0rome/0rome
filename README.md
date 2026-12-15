@@ -30,96 +30,114 @@ I'm an indie game developer focused on **Unity and C#**. I enjoy creating gamepl
 - 🔥 Currently building **SMILEY**, a first-person horror game
 
 ---
+
 ## 🎮 My Projects
 
-\<div align="center">
+<div align="center">
 
-\<table>
-\<tr>
-\<td width="50%" align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-### ☻ SMILEY
+<h3>☻ SMILEY</h3>
 
-\<img src="[https://github.com/user-attachments/assets/71aeaa32-13aa-4ffa-92fd-2a47d6f5e922](https://github.com/user-attachments/assets/71aeaa32-13aa-4ffa-92fd-2a47d6f5e922)" width="100%" alt="SMILEY gameplay screenshot">
+<img src="https://github.com/user-attachments/assets/71aeaa32-13aa-4ffa-92fd-2a47d6f5e922" width="100%" alt="SMILEY gameplay screenshot">
 
-**First-Person Horror Experience**
+<strong>First-Person Horror Experience</strong>
 
-Atmospheric horror game built with Unity HDRP.
+<p>Atmospheric horror game built with Unity HDRP.</p>
 
-\<a href="[https://github.com/0rome/Smiley](https://github.com/0rome/Smiley)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/Smiley">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View SMILEY">
+</a>
 
-\</td>
-\<td width="50%" align="center">
+</td>
+<td width="50%" align="center" valign="top">
 
-### ⛽ Gas Station Horror
+<h3>⛽ Gas Station Horror</h3>
 
-\<img src="[https://github.com/user-attachments/assets/57f052c2-0955-4034-9135-9248119f4223](https://github.com/user-attachments/assets/57f052c2-0955-4034-9135-9248119f4223)" width="100%" alt="Gas Station Horror screenshot">
+<img src="https://github.com/user-attachments/assets/57f052c2-0955-4034-9135-9248119f4223" width="100%" alt="Gas Station Horror screenshot">
 
-**Horror Game**
+<strong>Horror Game</strong>
 
-A horror experience set around an isolated gas station.
+<p>A horror experience set around an isolated gas station.</p>
 
-\<a href="[https://github.com/0rome/Gas-station-horror](https://github.com/0rome/Gas-station-horror)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/Gas-station-horror">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Gas Station Horror">
+</a>
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" align="center">
+<tr>
+<td width="50%" align="center" valign="top">
 
-### 🚀 Rocket Planet
+<h3>🚀 Rocket Planet</h3>
 
-\<img src="[https://avatars.mds.yandex.net/get-games/11385414/2a00000193acc201c3f3262f5dec807f2767//orig](https://avatars.mds.yandex.net/get-games/11385414/2a00000193acc201c3f3262f5dec807f2767//orig)" width="100%" alt="Rocket Planet screenshot">
+<img src="https://avatars.mds.yandex.net/get-games/11385414/2a00000193acc201c3f3262f5dec807f2767//orig" width="100%" alt="Rocket Planet screenshot">
 
-**Arcade Space Adventure**
+<strong>Arcade Space Adventure</strong>
 
-Explore planets, dodge asteroids and collect crystals.
+<p>Explore planets, dodge asteroids and collect crystals.</p>
 
-\<a href="[https://github.com/0rome/RocketPlanet](https://github.com/0rome/RocketPlanet)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/RocketPlanet">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Rocket Planet">
+</a>
 
-\</td>
-\<td width="50%" align="center">
+</td>
+<td width="50%" align="center" valign="top">
 
-### 🎯 Strikers
+<h3>🎯 Strikers</h3>
 
-\<img src="[https://github.com/0rome/Strikers/blob/main/s1.png?raw=true](https://github.com/0rome/Strikers/blob/main/s1.png?raw=true)" width="100%" alt="Strikers gameplay screenshot">
+<img src="https://github.com/0rome/Strikers/blob/main/s1.png?raw=true" width="100%" alt="Strikers gameplay screenshot">
 
-**1v1 Arena Combat**
+<strong>1v1 Arena Combat</strong>
 
-Fast-paced multiplayer battles with weapons and unique maps.
+<p>Fast-paced multiplayer battles with weapons and unique maps.</p>
 
-\<a href="[https://github.com/0rome/Strikers](https://github.com/0rome/Strikers)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/Strikers">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Strikers">
+</a>
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" align="center">
+<tr>
+<td width="50%" align="center" valign="top">
 
-### 🌌 Eathers Ink
+<h3>🌌 Eathers Inc</h3>
 
-\<img src="[https://github.com/0rome/Platformer/blob/main/s6.png?raw=true](https://github.com/0rome/Platformer/blob/main/s6.png?raw=true)" width="100%" alt="Eathers Ink screenshot">
+<img src="https://github.com/0rome/Platformer/blob/main/s6.png?raw=true" width="100%" alt="Eathers Inc screenshot">
 
-**Pixel Art Action Platformer**
+<strong>Pixel Art Action Platformer</strong>
 
-Fight against an organization that consumes entire planets.
+<p>Fight against an organization that consumes entire planets.</p>
 
-\<a href="[https://github.com/0rome/Eathers-Inc](https://github.com/0rome/Eathers-Inc).">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/Eathers-Inc">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Eathers Inc">
+</a>
 
-\</td>
-\<td width="50%" align="center">
+</td>
+<td width="50%" align="center" valign="top">
 
-### 🏀 Basketball Strik
+<h3>🏀 Basketball Strik</h3>
 
-\<img src="[https://github.com/0rome/BasketballStrik/blob/main/screen_1_2025-11-17_14-25-37.png?raw=true](https://github.com/0rome/BasketballStrik/blob/main/screen_1_2025-11-17_14-25-37.png?raw=true)" width="100%" alt="Basketball Strik screenshot">
+<img src="https://github.com/0rome/BasketballStrik/blob/main/screen_1_2025-11-17_14-25-37.png?raw=true" width="100%" alt="Basketball Strik screenshot">
 
-**Basketball Game**
+<strong>Basketball Game</strong>
 
-A basketball project focused on gameplay and mechanics.
+<p>A basketball project focused on gameplay and mechanics.</p>
 
-\<a href="[https://github.com/0rome/BasketballStrik](https://github.com/0rome/BasketballStrik)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+<a href="https://github.com/0rome/BasketballStrik">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Basketball Strik">
+</a>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\</div>
+</div>
+
 
 ---
 
