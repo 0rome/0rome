@@ -30,7 +30,101 @@ I'm an indie game developer focused on **Unity and C#**. I enjoy creating gamepl
 - 🔥 Currently building **SMILEY**, a first-person horror game
 
 ---
+## 🎮 My Projects
 
+\<div align="center">
+
+\<table>
+\<tr>
+\<td width="50%" align="center">
+
+### ☻ SMILEY
+
+\<img src="[https://github.com/user-attachments/assets/71aeaa32-13aa-4ffa-92fd-2a47d6f5e922](https://github.com/user-attachments/assets/71aeaa32-13aa-4ffa-92fd-2a47d6f5e922)" width="100%" alt="SMILEY gameplay screenshot">
+
+**First-Person Horror Experience**
+
+Atmospheric horror game built with Unity HDRP.
+
+\<a href="[https://github.com/0rome/Smiley](https://github.com/0rome/Smiley)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td>
+\<td width="50%" align="center">
+
+### ⛽ Gas Station Horror
+
+\<img src="[https://github.com/user-attachments/assets/57f052c2-0955-4034-9135-9248119f4223](https://github.com/user-attachments/assets/57f052c2-0955-4034-9135-9248119f4223)" width="100%" alt="Gas Station Horror screenshot">
+
+**Horror Game**
+
+A horror experience set around an isolated gas station.
+
+\<a href="[https://github.com/0rome/Gas-station-horror](https://github.com/0rome/Gas-station-horror)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td> \</tr>
+
+\<tr> \<td width="50%" align="center">
+
+### 🚀 Rocket Planet
+
+\<img src="[https://avatars.mds.yandex.net/get-games/11385414/2a00000193acc201c3f3262f5dec807f2767//orig](https://avatars.mds.yandex.net/get-games/11385414/2a00000193acc201c3f3262f5dec807f2767//orig)" width="100%" alt="Rocket Planet screenshot">
+
+**Arcade Space Adventure**
+
+Explore planets, dodge asteroids and collect crystals.
+
+\<a href="[https://github.com/0rome/RocketPlanet](https://github.com/0rome/RocketPlanet)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td>
+\<td width="50%" align="center">
+
+### 🎯 Strikers
+
+\<img src="[https://github.com/0rome/Strikers/blob/main/s1.png?raw=true](https://github.com/0rome/Strikers/blob/main/s1.png?raw=true)" width="100%" alt="Strikers gameplay screenshot">
+
+**1v1 Arena Combat**
+
+Fast-paced multiplayer battles with weapons and unique maps.
+
+\<a href="[https://github.com/0rome/Strikers](https://github.com/0rome/Strikers)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td> \</tr>
+
+\<tr> \<td width="50%" align="center">
+
+### 🌌 Eathers Ink
+
+\<img src="[https://github.com/0rome/Platformer/blob/main/s6.png?raw=true](https://github.com/0rome/Platformer/blob/main/s6.png?raw=true)" width="100%" alt="Eathers Ink screenshot">
+
+**Pixel Art Action Platformer**
+
+Fight against an organization that consumes entire planets.
+
+\<a href="[https://github.com/0rome/Eathers-Inc](https://github.com/0rome/Eathers-Inc).">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td>
+\<td width="50%" align="center">
+
+### 🏀 Basketball Strik
+
+\<img src="[https://github.com/0rome/BasketballStrik/blob/main/screen_1_2025-11-17_14-25-37.png?raw=true](https://github.com/0rome/BasketballStrik/blob/main/screen_1_2025-11-17_14-25-37.png?raw=true)" width="100%" alt="Basketball Strik screenshot">
+
+**Basketball Game**
+
+A basketball project focused on gameplay and mechanics.
+
+\<a href="[https://github.com/0rome/BasketballStrik](https://github.com/0rome/BasketballStrik)">\<img src="[https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+---
+
+
+---
 ## 🎮 Featured Project — SMILEY
 
 A first-person horror game built with **Unity HDRP**, focused on atmosphere, tension, immersive audio and enemy behavior.
