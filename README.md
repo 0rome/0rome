@@ -113,7 +113,7 @@ I'm an indie game developer focused on **Unity and C#**. I enjoy creating gamepl
 
 <p>Fight against an organization that consumes entire planets.</p>
 
-<a href="https://github.com/0rome/Eathers-Inc">
+<a href="https://github.com/0rome/Eathers-Inc.">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-9E1722?style=for-the-badge&logo=github&logoColor=white" alt="View Eathers Inc">
 </a>
 
