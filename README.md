@@ -193,11 +193,6 @@ A first-person horror game built with **Unity HDRP**, focused on atmosphere, ten
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=0rome&theme=dark&hide_border=true&background=0D1117&ring=E53945&fire=E53945&currStreakLabel=E53945" alt="GitHub streak" width="70%" />
 </div>
-
----
-<div align="center">
-  <img src="assets/banner.png" width="100%" alt="SMILEY Horror Background">
-</div>
 ---
 ## 📈 Contribution Activity
 
